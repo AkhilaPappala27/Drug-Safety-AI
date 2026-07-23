@@ -1,0 +1,9 @@
+drug1,drug2,severity,description
+Warfarin,Ibuprofen,High,Increased risk of bleeding
+Warfarin,Aspirin,High,Severe bleeding may occur
+Paracetamol,Alcohol,Moderate,Increased liver toxicity
+Metformin,Alcohol,Moderate,Risk of lactic acidosis
+Amoxicillin,Methotrexate,High,Toxicity may increase
+Digoxin,Verapamil,High,Digoxin levels may increase
+Simvastatin,Clarithromycin,High,Risk of muscle toxicity
+Lisinopril,Potassium,Moderate,Risk of hyperkalemia
